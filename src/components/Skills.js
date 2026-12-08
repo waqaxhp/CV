@@ -3,28 +3,28 @@ import { CheckCircleIcon } from "@heroicons/react/24/solid";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
-const core = [
-  {
-    name: "JavaScript",
-    value: 90,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "Python",
-    value: 70,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "C#",
-    value: 50,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "PHP",
-    value: 65,
-    icon: CheckCircleIcon,
-  },
-];
+// const core = [
+//   {
+//     name: "JavaScript",
+//     value: 90,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "Python",
+//     value: 70,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "C#",
+//     value: 50,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "PHP",
+//     value: 65,
+//     icon: CheckCircleIcon,
+//   },
+// ];
 const frameWorks = [
   {
     name: "HTML",
@@ -96,38 +96,38 @@ const operatingSystem = [
   },
 ];
 
-const otherTechnologies = [
-  {
-    name: "GIT",
-    value: 50,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "MongoDB",
-    value: 60,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "Node.js",
-    value: 50,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "Express.js",
-    value: 40,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "SQL",
-    value: 40,
-    icon: CheckCircleIcon,
-  },
-  {
-    name: "Firebase",
-    value: 40,
-    icon: CheckCircleIcon,
-  },
-];
+// const otherTechnologies = [
+//   {
+//     name: "GIT",
+//     value: 50,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "MongoDB",
+//     value: 60,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "Node.js",
+//     value: 50,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "Express.js",
+//     value: 40,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "SQL",
+//     value: 40,
+//     icon: CheckCircleIcon,
+//   },
+//   {
+//     name: "Firebase",
+//     value: 40,
+//     icon: CheckCircleIcon,
+//   },
+// ];
 
 export default function Skills() {
   useEffect(() => {
